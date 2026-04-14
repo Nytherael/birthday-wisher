@@ -2,8 +2,8 @@ import datetime as dt
 import os, random, pandas, smtplib
 
 LETTER_DIR = "letter_templates/"
-EMAIL = "kennethmccombs3@gmail.com"
-PASSWORD = "asee kucy yrqg svak"
+EMAIL = "your-email-here"
+PASSWORD = "smtplib-password-here" # Get from your email provider
 
 now = dt.datetime.now()
 today = (now.month, now.day)
